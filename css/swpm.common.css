@@ -1,0 +1,373 @@
+.swpm-margin-10 {
+  margin: 10px;
+}
+.swpm-margin-top-10 {
+  margin-top: 10px;
+}
+.swpm-margin-bottom-10 {
+  margin-bottom: 10px;
+}
+.swpm-hidden {
+  display: none;
+}
+.swpm-green-success-text {
+  font-weight: 700;
+  color: green;
+}
+.swpm-red-error-text {
+  font-weight: 700;
+  color: red;
+}
+.swpm-box-shadow {
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.swpm-yellow-box {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #ffffe0;
+  border-color: #e6db55;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-red-box {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #ffebe8;
+  border-color: #c00;
+  color: #333;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-orange-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  color: #3f2502;
+  background-color: #fff6d5;
+  border-color: #d1b655;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-white-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  color: #3c434a;
+  background-color: #fff;
+  border-color: #c3c4c7;
+  border-width: 1px;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+}
+.swpm-grey-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  background-color: #ddd;
+  border-color: #ccc;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-green-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  background-color: #ccf4d6;
+  border-color: #059b53;
+  color: #043b14;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-blue-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  background-color: #e7f4fe;
+  border-color: #aacee6;
+  color: #1d263b;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-submit-btn-default-style {
+  min-width: 150px;
+  padding: 0.5em 1em;
+  cursor: pointer;
+}
+.swpm-tooltip-notes-container {
+  position: relative;
+  display: inline-block;
+}
+.swpm-tooltip-notes-style-1 {
+  display: none;
+  margin-top: 5px;
+  padding: 4px 7px;
+  border-radius: 3px;
+  background-color: #2d2d2d;
+  color: #fff;
+  z-index: 9999;
+}
+.swpm-payment-block-ic-wrapper {
+  padding: 16px;
+}
+.swpm-button-wrapper input[type="submit"] {
+  width: auto !important;
+  height: auto !important;
+}
+.swpm-button-wrapper input[type="image"] {
+  width: auto !important;
+  height: auto !important;
+}
+.swpm-login-widget-form input,
+.swpm-login-widget-form checkbox {
+  width: auto;
+}
+.swpm-username-input,
+.swpm-password-input {
+  margin-bottom: 10px;
+}
+.swpm-login-submit {
+  margin: 10px 0;
+}
+.swpm-login-widget-action-msg {
+  font-weight: 700;
+}
+.swpm-logged-label {
+  font-weight: 700;
+}
+.swpm-logged-subs-status-value {
+  font-weight: 700;
+  color: #c00;
+}
+.swpm-logged-subs-status-description {
+  opacity: 0.8;
+}
+.swpm-edit-profile-link {
+  font-weight: 700;
+}
+.swpm-logged-logout-link {
+  font-weight: 700;
+}
+.swpm-pw-reset-submit-button {
+  margin: 10px 0;
+}
+.swpm-pw-reset-widget-form table {
+  border: none;
+}
+.swpm-pw-reset-widget-form tr {
+  border: none;
+}
+.swpm-pw-reset-widget-form td {
+  border: none;
+}
+.swpm-reset-pw-error {
+  font-weight: 700;
+  color: red;
+}
+.swpm-reset-pw-success-box {
+  margin: 10px 0;
+  padding: 15px 10px;
+  background-color: #ccf4d6;
+  border-color: #059b53;
+  color: #043b14;
+  border-radius: 3px 3px 3px 3px;
+  border-style: solid;
+  border-width: 1px;
+}
+.swpm-registration-widget-form td {
+  min-width: 100px;
+}
+.swpm-registration-widget-form input[type="text"],
+.swpm-registration-widget-form input[type="password"] {
+  width: 95%;
+  position: relative;
+}
+#swpm-accept-terms {
+  position: relative;
+}
+#swpm-accept-pp {
+  position: relative;
+}
+.swpm_already_used_registration_complete_link_msg {
+  font-weight: 700;
+}
+.swpm_registration_hidden_to_logged_users_msg {
+  font-weight: 700;
+}
+.swpm_registration_complete_link_invalid_msg {
+  font-weight: 700;
+}
+.swpm-edit-profile-form input[type="text"],
+.swpm-edit-profile-form input[type="password"] {
+  width: 95%;
+  position: relative;
+}
+.swpm-edit-profile-form select {
+  width: 95%;
+}
+.swpm-edit-profile-submit-section {
+  text-align: center;
+}
+.swpm-profile-account-delete-section {
+  text-align: center;
+}
+.swpm-profile-account-delete-section a {
+  color: red !important;
+}
+.swpm-profile-update-success {
+  font-weight: 700;
+  color: green;
+}
+.swpm-profile-update-error {
+  font-weight: 700;
+  color: red;
+}
+.swpm-restricted {
+  font-weight: 700;
+  color: red;
+}
+.swpm-select-box-left {
+  margin: 0;
+  padding-bottom: 5px;
+}
+.swpm-ppcp-txn-success-message {
+  font-weight: 700;
+  color: green;
+  margin: 15px 0;
+}
+.swpm_status_completed {
+  padding: 7px 15px;
+  width: auto;
+  display: inline-block;
+  text-align: center;
+  min-width: 80px;
+  border-radius: 4px;
+  background-color: #b6e4b6;
+}
+.swpm_status_refunded {
+  padding: 7px 15px;
+  width: auto;
+  display: inline-block;
+  text-align: center;
+  min-width: 80px;
+  border-radius: 4px;
+  background-color: #e4d4b6;
+}
+.swpm_status_general {
+  padding: 7px 15px;
+  width: auto;
+  display: inline-block;
+  text-align: center;
+  min-width: 80px;
+  border-radius: 4px;
+  background-color: #dedede;
+}
+.swpm_status_subscription,
+.swpm_status_subscription_created {
+  padding: 7px 15px;
+  width: auto;
+  display: inline-block;
+  text-align: center;
+  min-width: 80px;
+  border-radius: 4px;
+  background-color: #b6dee4;
+}
+.swpm_status_subscription_cancelled {
+  padding: 7px 15px;
+  width: auto;
+  display: inline-block;
+  text-align: center;
+  min-width: 80px;
+  border-radius: 4px;
+  background-color: #e4d4b6;
+}
+.swpm-active-subs-table {
+  width: 100%;
+}
+.swpm-active-subs-table td,
+.swpm-active-subs-table th {
+  text-align: left;
+  padding: 6px 10px;
+}
+.swpm-sub-attached-to-profile {
+  font-style: italic;
+  opacity: 0.7;
+}
+.swpm-cancel-subscription-button {
+  padding: 8px 15px;
+  text-align: center;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  margin: auto;
+}
+.swpm-cancel-subscription-button-active {
+  background-color: #ff6a6a;
+  cursor: pointer;
+  color: #fff;
+}
+.swpm-cancel-subscription-button-active:hover {
+  background-color: #d95e5e;
+  transition: 200ms;
+}
+.swpm-active-subs-api-key-error-msg {
+  color: #c00;
+}
+.swpm-cancel-subscription-form {
+  margin-bottom: 0;
+}
+@media (max-width: 420px) {
+  .swpm-pw-reset-text {
+    width: 100%;
+  }
+}
+.swpm-stats-container {
+  overflow: hidden;
+}
+.swpm-stats-container th {
+  font-weight: 700;
+}
+.swpm-stats-container .table-column {
+  order: 2;
+}
+.swpm-stats-container .char-column {
+  order: 1;
+}
+.swpm_report_date_range_form {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.swpm_report_date_range_form label {
+  font-size: smaller;
+}
+.swpm_report_date_range_form div:last-child {
+  margin-top: 5px;
+}
+.swpm_report_total_container {
+  margin-top: 6px;
+}
+@media (min-width: 768px) {
+  .swpm-stats-container {
+    display: flex;
+    align-items: center;
+  }
+  .swpm-stats-container .table-column {
+    min-width: 50%;
+    order: 1;
+  }
+  .swpm-stats-container .table-column-80X {
+    min-width: 80%;
+  }
+  .swpm-stats-container .char-column {
+    flex-grow: 1;
+    padding: 24px 10px;
+    order: 2;
+  }
+  .swpm_report_date_range_form div:last-child {
+    margin-top: 0;
+    margin-left: 4px;
+  }
+}
